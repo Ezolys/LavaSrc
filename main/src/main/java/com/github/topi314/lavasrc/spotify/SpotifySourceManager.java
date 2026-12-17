@@ -302,6 +302,7 @@ public class SpotifySourceManager extends MirroringAudioSourceManager implements
 
 	public JsonBrowser getJson(String uri) throws IOException {
 		var request = new HttpGet(uri);
+		request.addHeader("Accept-Language", "ja");
 		request.addHeader("Authorization", "Bearer " + this.tokenTracker.getAccessToken(false));
 		return LavaSrcTools.fetchResponseAsJson(this.httpInterfaceManager.getInterface(), request);
 	}

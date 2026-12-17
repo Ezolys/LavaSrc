@@ -97,7 +97,7 @@ public class SpotifyRequestPayload {
 	public static SpotifyRequestPayload forArtist(String id) {
 		return new SpotifyRequestPayload(ARTIST_OPERATION, ARTIST_HASH)
 			.withVariable("uri", "spotify:artist:" + id)
-			.withVariable("locale", "en")
+			.withVariable("locale", "ja")
 			.withVariable("includePrerelease", true);
 	}
 }

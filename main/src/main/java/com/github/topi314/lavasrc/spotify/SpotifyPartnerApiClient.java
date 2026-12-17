@@ -46,6 +46,7 @@ public class SpotifyPartnerApiClient {
 		var request = new HttpPost(PARTNER_API_BASE);
 
 		request.setHeader("User-Agent", USER_AGENT);
+		request.setHeader("Accept-Language", "ja");
 		request.setHeader("Content-Type", "application/json");
 		request.setHeader("Authorization", "Bearer " + this.tokenTracker.getAnonymousAccessToken());
 		request.setHeader("Spotify-App-Version", "1.2.80.289.gd6b01cc3");
